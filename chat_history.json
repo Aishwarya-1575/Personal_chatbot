@@ -1,0 +1,24 @@
+{
+  "sjabj.157@gmail.com": [
+    {
+      "user": "hi..",
+      "bot": "Hi there! How can I help you today?"
+    },
+    {
+      "user": "what is your name",
+      "bot": "I don't have a name. I am a large language model."
+    },
+    {
+      "user": "i will name you as pinky",
+      "bot": "Okay, you can call me Pinky.  How can I help you today?"
+    },
+    {
+      "user": "Hi pinky",
+      "bot": "Hi there!  How can I help you today?"
+    },
+    {
+      "user": "do you know that your pinky",
+      "bot": "My \"pinky\" is a metaphorical one.  I don't have a physical body, so I don't have fingers or a pinky.  I understand the reference, though!  Please complete your thought.  What about my pinky?"
+    }
+  ]
+}

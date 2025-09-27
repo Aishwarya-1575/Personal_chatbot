@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+
+    {
+      "name": "Launch Flask App (localhost:5000)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5000/",
+      "webRoot": "${workspaceFolder}/frontend",
+      "sourceMaps": true,
+      "trace": true
+    },
+
+    {
+      "name": "Python: Flask",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "args": ["run"],
+      "jinja": true,
+      "justMyCode": true
+    }
+
+  ]
+}
+

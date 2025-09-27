@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal ChatBot</title>
+
+  <!-- 📌 Pinterest-like font -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- 📦 Style -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- 🔥 Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+  <!-- 🧠 Custom Scripts -->
+  <script src="firebaseConfig.js" defer></script>
+  <script src="chat.js" defer></script>
+</head>
+<body>
+    <!-- 🔘 Floating History Icon -->
+<button id="floating-toggle" onclick="toggleSidebar()" title="Show Chat History">
+  📜
+</button>
+
+  <div class="main-container">
+
+    <!-- 🕒 Sidebar -->
+    <div id="sidebar" class="sidebar">
+      <h3>🕒 Chat History</h3>
+      <div id="history-box"></div>
+      <button id="toggle-btn" onclick="toggleSidebar()">Hide History</button>
+    </div>
+
+    <!-- 💬 Chat UI -->
+    <div class="chat-container" id="chat-area">
+      <h2>✨ Personal ChatBot</h2>
+
+      <div id="chat-box"></div>
+
+      <div class="input-area">
+        <input type="text" id="user-input" placeholder="Type your message..." />
+        <button onclick="sendMessage()">Send</button>
+        <button onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 📜 Floating Show History Button (hidden initially) -->
+  <button id="floating-toggle" onclick="toggleSidebar()" style="display: none;">
+    📜 Show History
+  </button>
+  <button id="floating-toggle" onclick="toggleSidebar()">Show History</button>
+
+</body>
+</html>
+
